@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.3"
 
 package:
   name: jupyverse-resource-usage
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-resource-usage/jupyverse_resource_usage-${{ version }}.tar.gz
-    sha256: 31d7e6b98e8d172f6ea9881d59e42a57b2707e187085639d4de820b857e65085
+    sha256: 8c21d48fe5fe9ce32ea3c8ef3cf8245bc4c91ad0b84430126e7dfd3e964ae2f5
 
 build:
   noarch: python
